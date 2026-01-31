@@ -36,5 +36,5 @@ async def get_items(skip: int = 0, limit: int = 10):
     }
 
 
-print("Hello, master!")
+print("Hello, dev!")
 
