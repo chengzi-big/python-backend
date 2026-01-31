@@ -34,3 +34,5 @@ async def get_items(skip: int = 0, limit: int = 10):
         "limit": limit,
         "items": [f"item_{i}" for i in range(skip, skip + limit)]
     }
+
+print("Hello, master!")
